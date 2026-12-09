@@ -1,0 +1,29 @@
+{
+  "name": "house-rental-spa",
+  "version": "1.0.0",
+  "description": "House Rental Web App (Full-Stack SPA) - Software Laboratory Project",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xKiterr/house-rental-spa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xKiterr/house-rental-spa/issues"
+  },
+  "homepage": "https://github.com/xKiterr/house-rental-spa#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0"
+  }
+}
