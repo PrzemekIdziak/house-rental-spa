@@ -11,16 +11,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xKiterr/house-rental-spa.git"
+    "url": "git+https://github.com/PrzemekIdziak/house-rental-spa.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/xKiterr/house-rental-spa/issues"
+    "url": "https://github.com/PrzemekIdziak/house-rental-spa/issues"
   },
-  "homepage": "https://github.com/xKiterr/house-rental-spa#readme",
+  "homepage": "https://github.com/PrzemekIdziak/house-rental-spa#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.4.0",
